@@ -17,6 +17,7 @@ redirect_from:
 
 
 ### News
+* <span class="news-date">Dec 2026</span> Our new video generation reward paper DenseReward, from my NVIDIA internship, is released!
 * <span class="news-date">Dec 2026</span> "Fire3D" is accepted to ICLR 2027! See you in San Francisco!
 * <span class="news-date">Sep 2026</span> Our new feed-forward interactive scene reconstruction paper Fire3D is released!
 * <span class="news-date">May 2026</span> Started my second summer internship at NVIDIA.
@@ -73,7 +74,7 @@ h3 {
 ### Experience
 
 <div class="cv-entry">
-  <div class="cv-entry-date">May 2026 - Present</div>
+  <div class="cv-entry-date">May 2026 - Dec 2026</div>
   <div class="cv-entry-info">
     <div class="cv-entry-title"><a href="https://research.nvidia.com/labs/cosmos-lab/">NVIDIA Cosmos Lab</a></div>
     <div class="cv-entry-role">Research Intern</div>
@@ -111,6 +112,25 @@ h3 {
 
 ### Selected Publications [<a href="https://scholar.google.com/citations?user=9iXQ-wsAAAAJ&hl=en">ALL</a>]
 
+
+<!-- paper start -->
+<div class="paper">
+
+<div class="pimg"> 
+<img class="pimg-densereward" src="/images/densereward.gif" width="200">
+</div>
+
+<div class="ptitle">DenseReward: Improving Video Generation with Learned Dense Rewards</div>
+
+<div class="pauthors"> <b><a href="https://xiahongchi.github.io/">Hongchi Xia</a></b>, <a href="https://zhonghaowang.com/">Zhonghao Wang</a>, <a href="https://ryanxli.github.io/">Xiang Li</a>, <a href="https://scholar.google.com/citations?user=MYRUJkUAAAAJ&hl=en">Akash Gokul</a>, <a href="https://www.gujinwei.org/">Jinwei Gu</a>, <a href="https://chenhsuanlin.bitbucket.io/">Chen-Hsuan Lin</a>, <a href="https://mingyuliu.net/">Ming-Yu Liu</a>, <a href="https://qianlim.github.io/">Qianli Ma</a></div>
+
+<div class="pvenue">
+<p>Arxiv Preprint</p>
+<p>[<a href="https://xiahongchi.github.io/DenseReward/">project</a>] [<a href="https://arxiv.org/pdf/2612.26930">paper</a>] [<a href="https://github.com/xiahongchi/DenseReward">code</a>] [<a href="https://huggingface.co/nvidia/DenseReward">model</a>] [<a href="https://huggingface.co/datasets/nvidia/DenseReward">dataset</a>]</p>
+</div>
+
+</div>
+<!-- paper end -->
 
 <!-- paper start -->
 <div class="paper">
